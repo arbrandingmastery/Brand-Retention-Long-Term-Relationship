@@ -1,0 +1,293 @@
+﻿<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Modul 4 — Retensi & Hubungan Jangka Panjang | AR Brand Mastery</title>
+
+  <!-- Safety -->
+  <meta name="robots" content="noindex,nofollow" />
+  <meta name="theme-color" content="#047857" />
+  <meta name="description" content="Modul 4 AR Brand Mastery: Retensi & Hubungan Jangka Panjang. Menjaga pelanggan tetap terhubung dan kembali membeli tanpa promosi terus-menerus." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#f6fbf8; --ink:#0f172a; --muted:rgba(15,23,42,.68);
+      --green-900:#064e3b; --green-800:#065f46; --green-700:#047857; --green-600:#059669;
+      --card:#fff; --stroke:rgba(15,23,42,.10);
+      --shadow:0 18px 45px rgba(2,44,34,.12); --shadow2:0 10px 30px rgba(2,44,34,.10);
+      --radius:18px; --radius2:22px; --container:1120px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;font-family:Inter,system-ui,Arial,sans-serif;color:var(--ink);
+      background:
+        radial-gradient(1200px 700px at 15% 10%, rgba(5,150,105,.18), transparent 60%),
+        radial-gradient(900px 520px at 85% 0%, rgba(4,120,87,.15), transparent 55%),
+        linear-gradient(180deg,#f0fff6,var(--bg) 38%,#fff 100%);
+    }
+    a{text-decoration:none;color:inherit}
+    .container{width:min(var(--container),calc(100% - 40px));margin:0 auto;}
+    .topbar{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.7);backdrop-filter:blur(12px);border-bottom:1px solid var(--stroke)}
+    .topbar-inner{display:flex;justify-content:space-between;align-items:center;padding:12px 0}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:800}
+    .logo{
+      width:38px;height:38px;border-radius:12px;
+      background:linear-gradient(135deg,var(--green-700),var(--green-900));
+      display:grid;place-items:center;color:#fff;font-size:14px;
+    }
+    .chip{padding:8px 12px;border-radius:999px;border:1px solid var(--stroke);background:#fff;font-size:13px}
+    .chip.primary{background:linear-gradient(135deg,var(--green-700),var(--green-900));color:#fff;font-weight:700}
+
+    header{padding:28px 0}
+    .hero-card{
+      background:linear-gradient(135deg,rgba(255,255,255,.9),rgba(255,255,255,.65));
+      border:1px solid var(--stroke);border-radius:var(--radius2);
+      padding:22px;box-shadow:var(--shadow)
+    }
+    h1{margin:10px 0;font-size:clamp(24px,3vw,36px);letter-spacing:-.03em}
+    p{line-height:1.7;color:rgba(15,23,42,.78);font-size:14.5px}
+
+    main{padding-bottom:30px}
+    .layout{display:grid;grid-template-columns:320px 1fr;gap:16px}
+    aside{
+      position:sticky;top:86px;background:#fff;border:1px solid var(--stroke);
+      border-radius:var(--radius);padding:14px;box-shadow:var(--shadow2)
+    }
+    .toc a{
+      display:flex;justify-content:space-between;padding:10px;border-radius:14px;
+      border:1px solid var(--stroke);margin-bottom:6px;font-size:13px
+    }
+    article{
+      background:#fff;border-radius:var(--radius2);
+      border:1px solid var(--stroke);padding:20px;box-shadow:var(--shadow)
+    }
+    .section{padding:14px 0;border-bottom:1px solid var(--stroke)}
+    .section:last-child{border-bottom:none}
+    h3{margin:0 0 10px;font-size:18px}
+    .box{
+      border:1px solid var(--stroke);border-radius:18px;
+      padding:14px;margin-top:10px;background:#fff
+    }
+    ul{padding-left:18px;font-size:14px;line-height:1.8}
+    textarea{
+      width:100%;min-height:120px;border-radius:14px;border:1px solid var(--stroke);
+      padding:10px;font-family:inherit;font-size:14px;line-height:1.6
+    }
+    .callout{
+      border-radius:18px;border:1px solid rgba(5,150,105,.18);
+      background: rgba(220,252,231,.35);
+      padding:14px;margin-top:10px;color: rgba(15,23,42,.78)
+    }
+    .btn{
+      padding:10px 14px;border-radius:999px;border:1px solid var(--stroke);
+      background:#fff;font-weight:700;font-size:13px;cursor:pointer
+    }
+    .btn.primary{background:linear-gradient(135deg,var(--green-700),var(--green-900));color:#fff}
+
+    footer{padding:22px 0;font-size:12px;color:rgba(15,23,42,.6)}
+    @media(max-width:960px){.layout{grid-template-columns:1fr}aside{position:relative}}
+    @media(max-width:560px){.container{width:calc(100% - 26px)} .btn{width:100%}}
+  </style>
+</head>
+
+<body>
+  <!-- Topbar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <div class="logo">AR</div>
+        <div>
+          <div>AR Brand Mastery</div>
+          <small>Modul 4 — Retensi & Hubungan Jangka Panjang</small>
+        </div>
+      </div>
+      <div>
+        <a class="chip" href="index.html">← Kembali</a>
+        <a class="chip primary" href="#worksheet">Worksheet</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <header>
+    <div class="container">
+      <div class="hero-card">
+        <h1>Retensi & Hubungan Jangka Panjang</h1>
+        <p>
+          Modul ini menutup sistem AR Brand Mastery dengan fokus pada
+          <b>menjaga hubungan</b>, <b>membangun kepercayaan jangka panjang</b>,
+          dan membuat pelanggan <b>kembali tanpa harus promosi terus-menerus</b>.
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container layout">
+      <!-- TOC -->
+      <aside>
+        <b>Daftar Isi</b>
+        <div class="toc">
+          <a href="#s1">1. Brand tidak berhenti di transaksi<span>01</span></a>
+          <a href="#s2">2. Relationship Loop<span>02</span></a>
+          <a href="#s3">3. Komunikasi pasca pembelian<span>03</span></a>
+          <a href="#s4">4. Retensi tanpa promosi agresif<span>04</span></a>
+          <a href="#worksheet">Worksheet<span>✓</span></a>
+          <a href="#closing">Penutup Sistem<span>✓</span></a>
+        </div>
+      </aside>
+
+      <!-- Content -->
+      <article>
+        <section id="s1" class="section">
+          <h3>1. Brand tidak berhenti di transaksi</h3>
+          <p>
+            Banyak bisnis fokus pada “bagaimana menjual”, tapi lupa bahwa
+            <b>keputusan terpenting justru terjadi setelah pembayaran</b>.
+          </p>
+          <div class="box">
+            <b>Setelah transaksi, pelanggan akan bertanya (diam-diam):</b>
+            <ul>
+              <li>Apakah keputusan saya tepat?</li>
+              <li>Apakah brand ini bisa dipercaya?</li>
+              <li>Apakah saya ingin berhubungan lagi?</li>
+            </ul>
+          </div>
+          <p style="margin-top:10px;">
+            Retensi terjadi ketika brand <b>menjawab pertanyaan ini tanpa diminta</b>.
+          </p>
+        </section>
+
+        <section id="s2" class="section">
+          <h3>2. Relationship Loop (bukan funnel)</h3>
+          <p>
+            Brand jangka panjang tidak bekerja dengan funnel yang memaksa,
+            tapi dengan <b>relationship loop</b>.
+          </p>
+          <div class="box">
+            <b>Relationship Loop:</b>
+            <ul>
+              <li>Transaksi pertama</li>
+              <li>Pengalaman yang konsisten</li>
+              <li>Penguatan nilai brand</li>
+              <li>Rasa percaya & nyaman</li>
+              <li>Pembelian ulang / rekomendasi</li>
+            </ul>
+          </div>
+          <div class="callout">
+            <b>Prinsip penting:</b><br>
+            Orang kembali bukan karena diskon, tapi karena <b>merasa cocok dan aman</b>.
+          </div>
+        </section>
+
+        <section id="s3" class="section">
+          <h3>3. Komunikasi pasca pembelian</h3>
+          <p>
+            Komunikasi setelah beli menentukan apakah brand kamu
+            terasa <b>serius atau transaksional</b>.
+          </p>
+          <div class="box">
+            <b>Hal sederhana yang berdampak besar:</b>
+            <ul>
+              <li>Penjelasan “apa yang perlu dilakukan selanjutnya”</li>
+              <li>Ekspektasi yang jelas (hasil tidak instan)</li>
+              <li>Bahasa yang tenang, tidak defensif</li>
+              <li>Channel support yang jelas</li>
+            </ul>
+          </div>
+        </section>
+
+        <section id="s4" class="section">
+          <h3>4. Retensi tanpa promosi agresif</h3>
+          <p>
+            Retensi bukan berarti sering jualan.
+            Retensi berarti <b>hadir secara relevan</b>.
+          </p>
+          <div class="box">
+            <b>Contoh pendekatan retensi sehat:</b>
+            <ul>
+              <li>Konten penguat nilai, bukan hard selling</li>
+              <li>Update kecil yang konsisten</li>
+              <li>Mengingatkan alasan awal mereka membeli</li>
+              <li>Memberi konteks, bukan tekanan</li>
+            </ul>
+          </div>
+          <p style="margin-top:10px;">
+            Brand yang matang lebih sering <b>mengingatkan</b> daripada <b>menawarkan</b>.
+          </p>
+        </section>
+
+        <section id="worksheet" class="section">
+          <h3>Worksheet Modul 4</h3>
+          <p>Isi ini untuk merancang sistem retensi yang realistis dan sesuai dengan karakter brand kamu.</p>
+
+          <div class="box">
+            <b>Pengalaman ideal setelah pembelian</b>
+            <textarea placeholder="Apa yang ingin pelanggan rasakan 1–7 hari setelah membeli? Aman, jelas, dihargai, dll..."></textarea>
+          </div>
+
+          <div class="box">
+            <b>Relationship Loop versi brand kamu</b>
+            <textarea placeholder="Transaksi → pengalaman → komunikasi → kepercayaan → pembelian ulang..."></textarea>
+          </div>
+
+          <div class="box">
+            <b>Hal yang TIDAK akan kamu lakukan demi retensi</b>
+            <textarea placeholder="Contoh: spam promo, urgensi palsu, janji hasil instan..."></textarea>
+          </div>
+
+          <button class="btn primary" style="margin-top:12px">
+            Simpan worksheet
+          </button>
+        </section>
+
+        <!-- FINAL CLOSING -->
+        <section id="closing" class="section">
+          <h3>Penutup: Sistem, bukan trik</h3>
+          <p>
+            Kamu sudah menyelesaikan seluruh modul AR Brand Mastery.
+            Jika kamu membaca dan mengerjakan worksheet dengan serius,
+            sekarang kamu tidak hanya punya strategi — kamu punya <b>sistem berpikir</b>.
+          </p>
+
+          <div class="callout">
+            <b>Ingat:</b><br>
+            Brand yang kuat tidak dibangun dari kecepatan,
+            tapi dari keputusan yang konsisten dan berulang.
+          </div>
+
+          <p style="margin-top:10px;">
+            Gunakan hasil dari keempat modul ini sebagai kompas.
+            Periksa kembali setiap 60–90 hari, dan biarkan brand kamu tumbuh
+            dengan tenang dan berkelanjutan.
+          </p>
+
+          <div class="box" style="margin-top:12px;">
+            <b>Jika suatu saat kamu ragu:</b>
+            <ul>
+              <li>Kembali ke Modul 1 → cek arah</li>
+              <li>Kembali ke Modul 2 → cek pesan</li>
+              <li>Kembali ke Modul 3 → cek trust & offer</li>
+            </ul>
+          </div>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      © <span id="year"></span> AR Brand Mastery · Instagram & Facebook resmi
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
